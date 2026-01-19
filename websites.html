@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Websites – Leistung von Deine Website (Beispiel-Unterseite)." />
+
+    <title>Websites • Deine Website</title>
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="orb orb--a" aria-hidden="true"></div>
+      <div class="orb orb--b" aria-hidden="true"></div>
+      <div class="orb orb--c" aria-hidden="true"></div>
+      <div class="grid" aria-hidden="true"></div>
+    </div>
+
+    <header class="header" id="top">
+      <nav class="nav">
+        <a class="brand" href="/index.html" aria-label="Zur Startseite">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14.8 33.8c3.4 3.4 15 3.4 18.4 0 3.4-3.4 3.4-15 0-18.4-3.4-3.4-15-3.4-18.4 0-3.4 3.4-3.4 15 0 18.4Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+              />
+              <path
+                d="M18 24c0-6 6-6 6-6s6 0 6 6-6 6-6 6-6 0-6-6Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+              />
+            </svg>
+          </span>
+          <span class="brand__text">Deine Website</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+          <span class="nav__toggleLines" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="/index.html#leistungen">Leistungen</a>
+          <a class="nav__link" href="/index.html#about">About</a>
+          <a class="nav__link" href="/index.html#kontakt">Kontakt</a>
+          <a class="nav__cta" href="/index.html#kontakt">Projekt anfragen</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero__left">
+          <div class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span>Leistung • Websites</span>
+          </div>
+
+          <h1 class="hero__title">
+            Websites, die
+            <span class="hero__titleAccent">hochwertig</span>
+            wirken.
+          </h1>
+
+          <p class="hero__subtitle">
+            Diese Unterseite ist ein Beispiel, wie du eine Leistung als eigene Seite ausbauen kannst – mit
+            Details, Paketen und einem klaren CTA.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="/index.html#kontakt">
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              Angebot anfragen
+            </a>
+            <a class="btn btn--ghost" href="/index.html">Zur Startseite</a>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="showcase" data-tilt>
+            <div class="showcase__glow" aria-hidden="true"></div>
+            <div class="showcase__card">
+              <div class="showcase__body">
+                <h2 class="showcase__title">Was du bekommst</h2>
+                <p class="showcase__text">Strukturiert, responsiv, schnell – und mit Premium-Details.</p>
+
+                <div class="miniGrid">
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 5h16v11H4V5Z" stroke="currentColor" stroke-width="2" />
+                        <path d="M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Landingpage</div>
+                    <div class="mini__desc">Klarer Fokus, starke Conversion</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Premium UI</div>
+                    <div class="mini__desc">Gloss, Glass, 3D-Tiefe</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 3v18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Komponenten</div>
+                    <div class="mini__desc">Wiederverwendbar & konsistent</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 12a8 8 0 1 0 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 4v8l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Performance</div>
+                    <div class="mini__desc">Schnell, sauber, leicht</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase__bottom">
+                <div class="badge">SEO Basics</div>
+                <div class="badge">Responsive</div>
+                <div class="badge">Launch</div>
+                <div class="badge">Support</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main class="main">
+      <section class="section">
+        <div class="section__header">
+          <h2 class="section__title">Pakete (Beispiel)</h2>
+          <p class="section__subtitle">
+            Optional: Hier kannst du Angebote in 2–3 Paketen darstellen.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-tilt>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 7h10v10H7V7Z" stroke="currentColor" stroke-width="2" />
+                <path d="M4 10V7a3 3 0 0 1 3-3h3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">Starter</h3>
+            <p class="card__text">Eine Seite, klarer Fokus, hochwertiger Look.</p>
+            <ul class="card__list">
+              <li>1 Landingpage</li>
+              <li>Design + Build</li>
+              <li>Deployment</li>
+            </ul>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="M3 12.5 12 17l9-4.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">Business</h3>
+            <p class="card__text">Mehr Inhalte, mehr Struktur, mehr Vertrauen.</p>
+            <ul class="card__list">
+              <li>3–5 Seiten</li>
+              <li>Struktur & Copy-Hilfe</li>
+              <li>SEO Basics</li>
+            </ul>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 12a8 8 0 1 0 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <path d="M12 4v8l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">Signature</h3>
+            <p class="card__text">Premium-Details, Micro-UX, maximaler Eindruck.</p>
+            <ul class="card__list">
+              <li>Designsystem</li>
+              <li>Animationen</li>
+              <li>Erweiterbarkeit</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Deine Website</div>
+          <div class="footer__small">Unterseite: Websites</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="/index.html">Startseite</a>
+          <span class="footer__sep" aria-hidden="true">•</span>
+          <span class="footer__small">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>

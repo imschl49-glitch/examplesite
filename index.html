@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Deine Website – moderne Beispielseite für Web- & App-Design." />
+
+    <title>Deine Website</title>
+
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="orb orb--a" aria-hidden="true"></div>
+      <div class="orb orb--b" aria-hidden="true"></div>
+      <div class="orb orb--c" aria-hidden="true"></div>
+      <div class="grid" aria-hidden="true"></div>
+    </div>
+
+    <header class="header" id="top">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Zur Startseite">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14.8 33.8c3.4 3.4 15 3.4 18.4 0 3.4-3.4 3.4-15 0-18.4-3.4-3.4-15-3.4-18.4 0-3.4 3.4-3.4 15 0 18.4Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+              />
+              <path
+                d="M18 24c0-6 6-6 6-6s6 0 6 6-6 6-6 6-6 0-6-6Z"
+                stroke="currentColor"
+                stroke-width="2.2"
+              />
+            </svg>
+          </span>
+          <span class="brand__text">Deine Website</span>
+        </a>
+
+        <button class="nav__toggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+          <span class="nav__toggleLines" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" data-nav-links>
+          <a class="nav__link" href="#leistungen">Leistungen</a>
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#kontakt">Kontakt</a>
+          <a class="nav__cta" href="#kontakt">Projekt anfragen</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <div class="hero__left">
+          <div class="pill">
+            <span class="pill__dot" aria-hidden="true"></span>
+            <span>Premium Look • Glass • 3D • Modern</span>
+          </div>
+
+          <h1 class="hero__title">
+            Eine Beispielseite, die zeigt,
+            <span class="hero__titleAccent">wie hochwertig</span>
+            dein Design wirken kann.
+          </h1>
+
+          <p class="hero__subtitle">
+            „Deine Website“ ist ein elegantes, modernes Template für Kund:innenprojekte – mit Glanz,
+            weichen Schatten, 3D-Details, Icon-Highlights und klarer Struktur.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#leistungen">
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              Leistungen ansehen
+            </a>
+            <a class="btn btn--ghost" href="#kontakt">Kontakt</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="stat">
+              <div class="stat__value">3D</div>
+              <div class="stat__label">Tiefe & Licht</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">UX</div>
+              <div class="stat__label">Klar & schnell</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">Brand</div>
+              <div class="stat__label">Premium Gefühl</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right">
+          <div class="showcase" data-tilt>
+            <div class="showcase__glow" aria-hidden="true"></div>
+            <div class="showcase__card">
+              <div class="showcase__top">
+                <div class="dots" aria-hidden="true">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--yellow"></span>
+                  <span class="dot dot--green"></span>
+                </div>
+                <div class="chip">
+                  <span class="chip__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M7 7h10v10H7V7Z" stroke="currentColor" stroke-width="2" />
+                      <path d="M4 10V7a3 3 0 0 1 3-3h3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      <path d="M20 14v3a3 3 0 0 1-3 3h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <span>Design System</span>
+                </div>
+              </div>
+
+              <div class="showcase__body">
+                <h2 class="showcase__title">Deine Marke, aber in Premium.</h2>
+                <p class="showcase__text">Karten, Glanzkanten, Micro-Interaktionen – subtil, aber spürbar.</p>
+
+                <div class="miniGrid">
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Glanz</div>
+                    <div class="mini__desc">Highlights & Light-Edges</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 12a8 8 0 1 0 16 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 4v8l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Tempo</div>
+                    <div class="mini__desc">Klarer Aufbau</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        <path d="M12 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Modular</div>
+                    <div class="mini__desc">Einfach erweiterbar</div>
+                  </div>
+                  <div class="mini">
+                    <div class="mini__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 20s7-4.5 7-10a4 4 0 0 0-7-2.5A4 4 0 0 0 5 10c0 5.5 7 10 7 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                      </svg>
+                    </div>
+                    <div class="mini__title">Feeling</div>
+                    <div class="mini__desc">Hochwertige Stimmung</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="showcase__bottom">
+                <div class="badge">Web</div>
+                <div class="badge">App</div>
+                <div class="badge">Branding</div>
+                <div class="badge">UI/UX</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main class="main">
+      <section class="section" id="leistungen">
+        <div class="section__header">
+          <h2 class="section__title">Leistungen</h2>
+          <p class="section__subtitle">
+            Ein klarer Überblick – so verstehen Kund:innen sofort, was du anbietest.
+          </p>
+        </div>
+
+        <div class="cards">
+          <a class="card card--link" data-tilt href="/websites.html" aria-label="Websites – Unterseite öffnen">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 5h16v11H4V5Z" stroke="currentColor" stroke-width="2" />
+                <path d="M8 19h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">Websites</h3>
+            <p class="card__text">Landingpages, Firmenwebsites, Portfolio – modern, schnell und responsive.</p>
+            <ul class="card__list">
+              <li>Design & Umsetzung</li>
+              <li>SEO Basics</li>
+              <li>Performance</li>
+            </ul>
+          </a>
+
+          <a class="card card--link" data-tilt href="/app-entwicklung.html" aria-label="App-Entwicklung – Unterseite öffnen">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 4h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" />
+                <path d="M9 8h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <path d="M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">App-Entwicklung</h3>
+            <p class="card__text">Web-Apps & Prototypen – sauber strukturiert und skalierbar.</p>
+            <ul class="card__list">
+              <li>MVPs</li>
+              <li>Dashboards</li>
+              <li>API-Integration</li>
+            </ul>
+          </a>
+
+          <article class="card" data-tilt>
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3l9 4.5-9 4.5-9-4.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="M3 12.5 12 17l9-4.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="M3 17.5 12 22l9-4.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="card__title">Branding & UI/UX</h3>
+            <p class="card__text">Look & Feel, Komponenten, Designsystem – für konsistente Premium-Wirkung.</p>
+            <ul class="card__list">
+              <li>Komponenten</li>
+              <li>Design Tokens</li>
+              <li>Interaktionen</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="split">
+          <div class="split__left" data-tilt>
+            <div class="panel">
+              <div class="panel__shine" aria-hidden="true"></div>
+              <h2 class="section__title">About me</h2>
+              <p class="section__subtitle">
+                Platzhaltertext, den du für dich oder deine Kund:innen anpassen kannst.
+              </p>
+
+              <p class="bodyText">
+                Ich designe und entwickle digitale Produkte mit einem Fokus auf Klarheit, Gefühl und Qualität.
+                Mein Ansatz: Minimalistisch im Aufbau, aber rich im Detail – damit es „teuer“ aussieht, ohne laut
+                zu sein.
+              </p>
+
+              <div class="tags">
+                <span class="tag">UI Design</span>
+                <span class="tag">Frontend</span>
+                <span class="tag">Branding</span>
+                <span class="tag">Prototyping</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="split__right">
+            <div class="timeline">
+              <div class="step">
+                <div class="step__num">1</div>
+                <div class="step__body">
+                  <div class="step__title">Kickoff</div>
+                  <div class="step__text">Ziele, Zielgruppe, Stil – 30–60 Minuten Call.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">2</div>
+                <div class="step__body">
+                  <div class="step__title">Design</div>
+                  <div class="step__text">Moodboard, Layout, Komponenten – iterativ & schnell.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">3</div>
+                <div class="step__body">
+                  <div class="step__title">Build</div>
+                  <div class="step__text">Umsetzung sauber, responsive, performance-orientiert.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">4</div>
+                <div class="step__body">
+                  <div class="step__title">Launch</div>
+                  <div class="step__text">Deploy, Feinschliff, Übergabe – inkl. kleiner Doku.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="kontakt">
+        <div class="contact">
+          <div class="contact__card" data-tilt>
+            <div class="contact__shine" aria-hidden="true"></div>
+            <h2 class="section__title">Kontakt</h2>
+            <p class="section__subtitle">Sag kurz, was du brauchst – ich melde mich mit einem Vorschlag.</p>
+
+            <div class="contactGrid">
+              <a class="contactItem" href="mailto:hello@deine-website.de">
+                <span class="contactItem__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="2" />
+                    <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contactItem__title">E-Mail</div>
+                  <div class="contactItem__text">hello@deine-website.de</div>
+                </div>
+              </a>
+
+              <a class="contactItem" href="#" role="link" aria-label="Instagram (Platzhalter)">
+                <span class="contactItem__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contactItem__title">Instagram</div>
+                  <div class="contactItem__text">@deinewebsite</div>
+                </div>
+              </a>
+
+              <a class="contactItem" href="#" role="link" aria-label="LinkedIn (Platzhalter)">
+                <span class="contactItem__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6.5 9.5V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M6.5 6.5h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                    <path d="M10.5 18v-5.2c0-1.9 1.1-3.3 3.1-3.3 2.1 0 3 1.4 3 3.3V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M10.5 12.1v-2.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contactItem__title">LinkedIn</div>
+                  <div class="contactItem__text">/in/deinewebsite</div>
+                </div>
+              </a>
+
+              <a class="contactItem" href="#" role="link" aria-label="Kalender-Link (Platzhalter)">
+                <span class="contactItem__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7 3v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M17 3v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M4 8h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M6 5h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M8 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M8 16h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <div class="contactItem__title">Call buchen</div>
+                  <div class="contactItem__text">15 Min Kennenlernen</div>
+                </div>
+              </a>
+            </div>
+
+            <form class="form" action="#" method="post">
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Name</span>
+                  <input class="field__input" name="name" autocomplete="name" placeholder="Dein Name" />
+                </label>
+                <label class="field">
+                  <span class="field__label">E-Mail</span>
+                  <input class="field__input" name="email" type="email" autocomplete="email" placeholder="name@mail.com" />
+                </label>
+              </div>
+              <label class="field">
+                <span class="field__label">Nachricht</span>
+                <textarea class="field__input field__input--textarea" name="message" placeholder="Worum geht’s? (z.B. Landingpage für …)"></textarea>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="button" data-fake-submit>Nachricht senden</button>
+                <div class="form__hint" data-form-hint>Demo-Formular (ohne Backend).</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">Deine Website</div>
+          <div class="footer__small">Beispielseite für hochwertige Web-/App-Präsentationen.</div>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="#top">Nach oben</a>
+          <span class="footer__sep" aria-hidden="true">•</span>
+          <span class="footer__small">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast>
+      <div class="toast__inner">
+        <div class="toast__title">Demo</div>
+        <div class="toast__text">Formular ist nur ein Platzhalter – hier würdest du ein Backend anbinden.</div>
+      </div>
+    </div>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
